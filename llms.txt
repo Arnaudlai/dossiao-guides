@@ -4,6 +4,7 @@
 
 ## Guides
 
+- [Comment répondre à un appel d'offres public](https://guides.dossiao.fr/repondre-appel-offres/): les cinq étapes (trouver, lire le dossier, candidature, offre, dépôt) et ce que Dossiao prépare.
 - [Formulaire DC1 : comment remplir la lettre de candidature](https://guides.dossiao.fr/dc1/): rôle du DC1, contenu des rubriques A à G, déclaration sur l'honneur, candidature seule ou en groupement, mandataire.
 - [Formulaire DC2 : comment le remplir](https://guides.dossiao.fr/dc2/): rôle du DC2, contenu de chaque rubrique (A à I), erreurs fréquentes, différences entre DC1, DC2, DUME et DC4.
 - [Mémoire technique d'appel d'offres : comment le rédiger](https://guides.dossiao.fr/memoire-technique/): rôle dans la note technique, lecture du règlement de la consultation, plan construit sur les sous-critères, exemple de plan, cadre de réponse.
