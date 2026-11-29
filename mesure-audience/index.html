@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mesure d'audience des guides · Dossiao</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://guides.dossiao.fr/mesure-audience/">
+<link rel="icon" href="https://c0dc1aadd94017c4360f7e30eddb16f6.cdn.bubble.io/cdn-cgi/image/f=auto,w=128,fit=contain,dpr=1/f1794658550076x903857763857290000/dossiao-logo-512.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="top"><div class="w">
+<a class="brand" href="https://dossiao.fr/"><img src="https://c0dc1aadd94017c4360f7e30eddb16f6.cdn.bubble.io/cdn-cgi/image/f=auto,w=128,fit=contain,dpr=1/f1794658550076x903857763857290000/dossiao-logo-512.png" alt="" width="32" height="32">Dossiao</a>
+</div></header>
+<main class="w">
+<p class="crumb"><a href="https://dossiao.fr/">Dossiao</a> › <a href="https://guides.dossiao.fr/">Guides</a> › Mesure d'audience</p>
+<h1>Mesure d'audience des guides</h1>
+<p class="lead">Les guides de Dossiao utilisent Umami pour compter les visites. Cet outil ne dépose aucun cookie, ne conserve pas votre adresse IP et ne vous suit pas d'un site à l'autre.</p>
+<p>Les données servent uniquement à produire des statistiques anonymes : pages consultées, site d'origine, type d'appareil, langue et pays. Le détail figure dans la <a href="https://dossiao.fr/confidentialite">politique de confidentialité de Dossiao</a>.</p>
+<p>Vous pouvez refuser cette mesure. Le choix est enregistré dans ce navigateur et vaut pour toutes les pages de guides.dossiao.fr.</p>
+<p><a class="btn" href="#" id="b">Ne plus compter mes visites</a></p>
+<p id="s" class="src"></p>
+</main>
+<footer><div class="w">
+© 2026 Dossiao · <a href="https://guides.dossiao.fr/">Tous les guides</a> · <a href="https://dossiao.fr/confidentialite">Politique de confidentialité</a> · <a href="https://dossiao.fr/mentions-legales">Mentions légales</a>
+</div></footer>
+<script>
+(function(){var b=document.getElementById('b'),s=document.getElementById('s');
+function off(){try{return localStorage.getItem('umami.disabled')==='1'}catch(e){return false}}
+function show(){if(off()){b.textContent='Compter à nouveau mes visites';s.textContent='Vos visites ne sont pas comptées sur ce navigateur.'}else{b.textContent='Ne plus compter mes visites';s.textContent='Vos visites sont comptées de façon anonyme.'}}
+b.addEventListener('click',function(e){e.preventDefault();try{if(off()){localStorage.removeItem('umami.disabled')}else{localStorage.setItem('umami.disabled','1')}}catch(err){s.textContent='Ce navigateur ne permet pas d\'enregistrer votre choix.';return}show()});
+show()})();
+</script>
+</body>
+</html>
