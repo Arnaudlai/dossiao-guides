@@ -1,0 +1,13 @@
+# Dossiao
+
+> Dossiao est un service en ligne français qui aide les PME à répondre aux appels d'offres publics : recherche et alertes sur les marchés publiés au BOAMP, préparation automatique des formulaires DC1 et DC2, rédaction du mémoire technique. Offre gratuite, puis 29 € HT et 59 € HT par mois.
+
+## Guides
+
+- [Formulaire DC2 : comment le remplir](https://guides.dossiao.fr/dc2/): rôle du DC2, contenu de chaque rubrique (A à I), erreurs fréquentes, différences entre DC1, DC2, DUME et DC4.
+
+## Le service
+
+- [Accueil de Dossiao](https://dossiao.fr/): présentation du service
+- [Recherche d'appels d'offres](https://dossiao.fr/recherche): appels d'offres publics en cours
+- [Tarifs](https://dossiao.fr/pricing): offres Gratuit, Essentiel et Pro
