@@ -1,0 +1,36 @@
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:Inter,system-ui,sans-serif;font-size:17px;line-height:1.7;color:#3D4658;background:#fff}
+a{color:#1D4ED8}
+.w{max-width:700px;margin:0 auto;padding:0 20px}
+header.top{border-bottom:1px solid #E6EAF2}
+header.top .w{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:14px;padding-bottom:14px;max-width:1040px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#1B2333;font-family:Sora,Inter,sans-serif;font-weight:700;font-size:20px}
+.brand img{width:32px;height:32px;border-radius:8px}
+.btn{display:inline-block;background:#F59F0A;color:#1B2333;font-weight:600;text-decoration:none;border-radius:10px;padding:11px 18px;font-size:15px;white-space:nowrap}
+.btn:hover{background:#E08E00}
+.crumb{font-size:14px;color:#6B7689;margin:28px 0 10px}
+.crumb a{color:#6B7689}
+h1,h2,h3{font-family:Sora,Inter,sans-serif;color:#1B2333;line-height:1.25}
+h1{font-size:36px;font-weight:700;margin:0 0 12px}
+h2{font-size:25px;font-weight:700;margin:44px 0 10px}
+h3{font-size:18px;font-weight:600;margin:26px 0 4px}
+h3+p{margin-top:0}
+.meta{font-size:14px;color:#6B7689;margin:0 0 26px}
+.lead{font-size:19px;color:#1B2333}
+table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.5}
+th,td{text-align:left;padding:10px 12px 10px 0;border-bottom:1px solid #E6EAF2;vertical-align:top}
+th{font-weight:600;color:#1B2333}
+.tw{overflow-x:auto;margin:14px 0}
+.tw table{min-width:500px}
+.try{border-top:1px solid #E6EAF2;border-bottom:1px solid #E6EAF2;padding:22px 0;margin:38px 0}
+.try p{margin:0 0 14px}
+.src{font-size:14px;color:#6B7689}
+.list{list-style:none;padding:0;margin:26px 0}
+.list li{border-bottom:1px solid #E6EAF2;padding:16px 0}
+.list a{font-family:Sora,Inter,sans-serif;font-weight:600;font-size:19px;color:#1B2333;text-decoration:none}
+.list a:hover{color:#1D4ED8}
+.list p{margin:4px 0 0;font-size:16px}
+footer{border-top:1px solid #E6EAF2;margin-top:54px;padding:22px 0 34px;font-size:14px;color:#6B7689}
+footer a{color:#6B7689}
+@media(max-width:600px){body{font-size:16px}h1{font-size:28px}h2{font-size:22px;margin-top:36px}.lead{font-size:17px}header.top .btn{padding:9px 12px;font-size:14px}}
