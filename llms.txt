@@ -12,7 +12,7 @@
 - [Formulaire DC4 : déclaration de sous-traitance](https://guides.dossiao.fr/dc4/): rôle du DC4, remise avec l'offre ou en cours de marché (acte spécial, silence de 21 jours), rubriques A à N, paiement direct à partir de 600 € TTC.
 - [DUME : à quoi sert le document unique de marché européen](https://guides.dossiao.fr/dume/): définition, six parties du formulaire, service DUME de l'État, comparaison avec le DC1 et le DC2.
 - [Appels d'offres BTP : où les trouver, comment y répondre](https://guides.dossiao.fr/appels-offres-btp/): chiffres des marchés de travaux publiés au BOAMP sur 12 mois (corps d'état, acheteurs, départements), seuils de publicité 2026-2027, lots, pièces du dossier, exemples de marchés en cours.
-- [Mémoire technique BTP : plan type et exemple](https://guides.dossiao.fr/memoire-technique-btp/): sous-critères notés dans un marché de travaux, pièces à lire (RC, CCTP, CCAP, DPGF), plan type, extrait rédigé pour un lot menuiseries en site occupé, PPSPS.
+- [Mémoire technique BTP : plan type et exemple](https://guides.dossiao.fr/memoire-technique-btp/): sous-critères notés dans un marché de travaux, pièces à lire (RC, CCTP, CCAP, DPGF), modèle de plan, extrait rédigé pour un lot menuiseries en site occupé, points clés par corps d'état (électricité, gros œuvre, plomberie, peinture, menuiserie), PPSPS.
 
 ## Le service
 
