@@ -13,6 +13,8 @@
 - [DUME : à quoi sert le document unique de marché européen](https://guides.dossiao.fr/dume/): définition, six parties du formulaire, service DUME de l'État, comparaison avec le DC1 et le DC2.
 - [Appels d'offres BTP : où les trouver, comment y répondre](https://guides.dossiao.fr/appels-offres-btp/): chiffres des marchés de travaux publiés au BOAMP sur 12 mois (corps d'état, acheteurs, départements), seuils de publicité 2026-2027, lots, pièces du dossier, exemples de marchés en cours.
 - [Mémoire technique BTP : plan type et exemple](https://guides.dossiao.fr/memoire-technique-btp/): sous-critères notés dans un marché de travaux, pièces à lire (RC, CCTP, CCAP, DPGF), modèle de plan, extrait rédigé pour un lot menuiseries en site occupé, points clés par corps d'état (électricité, gros œuvre, plomberie, peinture, menuiserie), PPSPS.
+- [Veille appels d'offres : trouver les marchés de son secteur](https://guides.dossiao.fr/veille-appels-offres/): sources (BOAMP, profils d'acheteurs, journaux d'annonces légales, TED), alertes gratuites, réglage par descripteurs et zone, tri d'un avis en cinq questions, suivi des attributions.
+- [Logiciel de réponse aux appels d'offres](https://guides.dossiao.fr/logiciel-appel-offres/): ce qu'un logiciel fait à chaque étape (veille, DC1 et DC2, mémoire technique par IA), ce qu'il ne fait pas (prix, dépôt), six critères de choix, offres et prix de Dossiao.
 
 ## Le service
 
